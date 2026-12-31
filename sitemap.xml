@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Roblox</title>
+    <meta name="description" content="Play, create, and explore millions of user-generated 3D experiences on Roblox.">
+    <meta property="og:title" content="Home - Roblox">
+    <meta property="og:description" content="Play, create, and explore millions of user-generated 3D experiences on Roblox.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#191b1d">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Roblox">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="_external/fonts.googleapis.com/css2_d65dc3c.css" rel="stylesheet">
+    <script type="module" crossorigin="" src="assets/index-1b7WIoXe.js"></script>
+    <link rel="stylesheet" crossorigin="" href="assets/index-CiSUC30b.css">
+  </head>
+  <body id="rbx-body" dir="ltr" class="rbx-body theme-inferno-blast builder-font color-mode-light light-theme">
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/sw.js', { scope: '/' })
+            .catch(function(err) {
+              console.warn('[PWA] Service worker registration failed:', err);
+            });
+        });
+      }
+    </script>
+  
+
+</body></html>
